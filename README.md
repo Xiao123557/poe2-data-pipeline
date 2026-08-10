@@ -104,6 +104,19 @@ git clone https://github.com/yourusername/poe2-data-pipeline.git
 > Lake, generating market insights including top traded currencies 
 > and price categorization.
 
+## Project 2: POE2 Divine Profit Pipeline
+
+Analyzes 277+ POE2 currencies across Currency, Fragments, 
+Essences and Runes to identify best profit opportunities 
+relative to Divine Orbs.
+
+### Features
+- Fetches 277+ currencies across 4 types
+- Calculates profit margins relative to divine orb
+- Categorizes trades as HOT, GOOD, OK
+- Identifies best volume and liquidity opportunities
+- Full medallion architecture — Bronze, Silver, Gold
+  
 ## Connect
 - LinkedIn: linkedin.com/in/nishant-pimple
 - Email: jiten.nish@gmail.com
